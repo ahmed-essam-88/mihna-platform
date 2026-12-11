@@ -1,0 +1,1562 @@
+[
+ {
+  "slug": "plumbing-basics",
+  "category": "plumbing",
+  "level": {
+   "en": "Beginner",
+   "ar": "مبتدئ"
+  },
+  "instructor": {
+   "en": "Ahmed Essam",
+   "ar": "احمد عصام"
+  },
+  "hours": 3,
+  "en": {
+   "title": "Plumbing basics: tools, pipes and fittings",
+   "desc": "The tools every plumber carries, and how PPR, PVC and copper actually join.",
+   "long": "Three lessons that cover the tools, the three pipe families you meet in an Egyptian flat, and the pressure test that tells you a joint holds before you close the wall."
+  },
+  "ar": {
+   "title": "أساسيات السباكة: العدة والمواسير والوصلات",
+   "desc": "العدة اللي كل سباك شايلها، وإزاي بتتوصل المواسير PPR و PVC والنحاس.",
+   "long": "تلات دروس: العدة، وتلات أنواع مواسير هتقابلها في أي شقة، واختبار الضغط اللي بيقولك الوصلة ماسكة قبل ما تقفل الحيطة."
+  },
+  "lessons": [
+   {
+    "slug": "tools",
+    "en": {
+     "title": "The tools you actually need",
+     "body": "Start with two adjustable wrenches, a pipe cutter, a deburring tool, PTFE tape, a spirit level and a bucket. A cutter gives a square end; a hacksaw leaves burrs that cut the seal. Test every joint with a paper towel before you box anything in."
+    },
+    "ar": {
+     "title": "العدة اللي فعلاً محتاجها",
+     "body": "ابدأ بمفتاحين إنجليزي، وقاطع مواسير، ومبرد شطف، وشريط تفلون، وميزان مياه، وبرميل. القاطع بيدي نهاية مربعة، أما المنشار بيسيب نتوءات بتقطع السيل. اختبر كل وصلة بمنديل ورق قبل ما تقفل أي حاجة."
+    },
+    "minutes": 12,
+    "quiz": [
+     {
+      "q": {
+       "en": "Which tool gives a square end on a plastic pipe?",
+       "ar": "أنهي عدة بتدي نهاية مربعة في ماسورة بلاستيك؟"
+      },
+      "options": [
+       {
+        "en": "A pipe cutter",
+        "ar": "قاطع مواسير"
+       },
+       {
+        "en": "A hacksaw",
+        "ar": "منشار حديد"
+       },
+       {
+        "en": "A chisel",
+        "ar": "إزميل"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "pipe-types",
+    "en": {
+     "title": "PPR, PVC and copper",
+     "body": "PPR joins with heat: heat the pipe and the fitting, push straight, hold four seconds, no twisting. PVC uses solvent cement on a clean dry surface. Copper is soldered or press-fitted, and a PPR thread never goes straight onto metal without a brass transition fitting."
+    },
+    "ar": {
+     "title": "PPR و PVC والنحاس",
+     "body": "PPR بيتوصل بالحرارة: سخّن الماسورة والوصلة، ادخلهم عدل، وامسك أربع ثواني من غير لف. PVC بيتوصل بغراء مذيب على سطح نضيف وناشف. النحاس بيتلحم أو بيتكبس، ومفيش قلاووظ PPR على معدن مباشرة من غير وصلة نحاس انتقالية."
+    },
+    "minutes": 14,
+    "quiz": [
+     {
+      "q": {
+       "en": "What must you never do when joining PPR?",
+       "ar": "إيه اللي مينفعش تعمله وإنت بتوصل PPR؟"
+      },
+      "options": [
+       {
+        "en": "Twist the fitting while it is hot",
+        "ar": "تلف الوصلة وهي سخنة"
+       },
+       {
+        "en": "Heat the fitting",
+        "ar": "تسخّن الوصلة"
+       },
+       {
+        "en": "Hold it for four seconds",
+        "ar": "تمسكها أربع ثواني"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "pressure-test",
+    "en": {
+     "title": "Testing before you close the wall",
+     "body": "Cap every outlet, fill the run with water at working pressure and leave it at least thirty minutes. Watch the gauge: a slow drop is a weeping joint, not something to ignore. Tile or plaster only after the needle holds steady."
+    },
+    "ar": {
+     "title": "الاختبار قبل ما تقفل الحيطة",
+     "body": "سد كل مخرج، املا الخط بماية على ضغط التشغيل، وسيبه نص ساعة على الأقل. راقب المؤشر: نزول بطيء معناه وصلة بتنقط، مش حاجة تتجاهلها. بلّط أو بيّض بعد ما المؤشر يثبت بس."
+    },
+    "minutes": 10,
+    "quiz": [
+     {
+      "q": {
+       "en": "A gauge that drops slowly during the test means:",
+       "ar": "المؤشر بينزل ببطء في الاختبار معناه:"
+      },
+      "options": [
+       {
+        "en": "A joint is weeping",
+        "ar": "فيه وصلة بتنقط"
+       },
+       {
+        "en": "The pipe is fine",
+        "ar": "الماسورة سليمة"
+       },
+       {
+        "en": "The gauge is broken",
+        "ar": "المؤشر باظ"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "leak-repair",
+  "category": "plumbing",
+  "level": {
+   "en": "Intermediate",
+   "ar": "متوسط"
+  },
+  "instructor": {
+   "en": "Ahmed Essam",
+   "ar": "احمد عصام"
+  },
+  "hours": 2,
+  "en": {
+   "title": "Finding and fixing leaks",
+   "desc": "Trace a leak to the joint that caused it, repair it so it holds, and know when to call the building plumber.",
+   "long": "The wet patch is rarely where the break is. These lessons show how water travels, what a real repair looks like on copper and on PPR, and the cases where the right move is to stop."
+  },
+  "ar": {
+   "title": "كشف التسريبات وإصلاحها",
+   "desc": "وصّل للتسريب للوصلة اللي سبّبته، صلّحها بحيث تمسك، واعرف إمتى تسيبها لسباك العمارة.",
+   "long": "البقعة المبلولة نادرًا ما تكون مكان الكسر. الدروس دي بتوريك إزاي الماية بتمشي، وشكل الإصلاح الحقيقي في النحاس وفي PPR، والحالات اللي الصح فيها إنك تقف."
+  },
+  "lessons": [
+   {
+    "slug": "find",
+    "en": {
+     "title": "Trace the leak before you cut",
+     "body": "Dry the pipe, wrap it in tissue and watch which part darkens first. Water runs along the outside of a pipe, so the wet spot is often below the break. Check joints and valves, not only the middle of the run."
+    },
+    "ar": {
+     "title": "اتبع التسريب قبل ما تقطع",
+     "body": "نشّف الماسورة، لفها بمنديل، وشوف أنهي جزء بيتغمق الأول. الماية بتمشي على سطح الماسورة، فالبقعة المبلولة غالبًا تحت الكسر. بص على الوصلات والمحابس، مش نص الخط بس."
+    },
+    "minutes": 12,
+    "quiz": [
+     {
+      "q": {
+       "en": "Where is the leak usually found?",
+       "ar": "فين غالبًا يكون التسريب؟"
+      },
+      "options": [
+       {
+        "en": "At a joint or valve",
+        "ar": "عند وصلة أو محبس"
+       },
+       {
+        "en": "Always at the wet spot",
+        "ar": "دايمًا عند البقعة المبلولة"
+       },
+       {
+        "en": "At the end of the pipe",
+        "ar": "عند آخر الماسورة"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "fix",
+    "en": {
+     "title": "A repair that holds",
+     "body": "On a pinhole in copper, cut out the damaged section and fit a compression coupling; tape is a stopgap. On PPR, cut back past the crack and weld in a new piece, using two elbows if the gap is short."
+    },
+    "ar": {
+     "title": "إصلاح بيمسك",
+     "body": "في النحاس، اقطع الجزء التالف وركّب وصلة كبس؛ الشريط حل مؤقت. في PPR، اقطع بعد الشرخ والحم قطعة جديدة، وبكوعين لو المسافة قصيرة."
+    },
+    "minutes": 14,
+    "quiz": [
+     {
+      "q": {
+       "en": "A compression coupling is used on:",
+       "ar": "وصلة الكبس بتتستخدم في:"
+      },
+      "options": [
+       {
+        "en": "Copper pipe",
+        "ar": "مواسير النحاس"
+       },
+       {
+        "en": "PPR pipe",
+        "ar": "مواسير PPR"
+       },
+       {
+        "en": "Garden hose",
+        "ar": "خرطوم الجنينة"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "when-to-call",
+    "en": {
+     "title": "When to stop and call",
+     "body": "If the leak is inside a wall with no access panel, behind tiles, or on the main riser, shut the valve and call the building plumber. Drilling blind into a wet wall risks the electrics next to it."
+    },
+    "ar": {
+     "title": "إمتى تقف وتنادي حد",
+     "body": "لو التسريب جوه حيطة من غير باب فتحة، أو ورا بلاط، أو على الماسورة الرئيسية، اقفل المحبس ونادي سباك العمارة. الحفر الأعمى في حيطة مبلولة بيعرّض الكهرباء اللي جنبها للخطر."
+    },
+    "minutes": 8,
+    "quiz": [
+     {
+      "q": {
+       "en": "A leak behind tiles with no access panel should be:",
+       "ar": "تسريب ورا بلاط ومن غير فتحة المفروض:"
+      },
+      "options": [
+       {
+        "en": "Left to the building plumber",
+        "ar": "تسيبه لسباك العمارة"
+       },
+       {
+        "en": "Covered with tape",
+        "ar": "تغطيه بشريط"
+       },
+       {
+        "en": "Ignored",
+        "ar": "تتجاهله"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "bathroom-install",
+  "category": "plumbing",
+  "level": {
+   "en": "Intermediate",
+   "ar": "متوسط"
+  },
+  "instructor": {
+   "en": "Ahmed Essam",
+   "ar": "احمد عصام"
+  },
+  "hours": 4,
+  "en": {
+   "title": "Installing a bathroom set",
+   "desc": "Heights, a floor-mounted WC and a seal that survives daily use.",
+   "long": "Set the heights before you drill, set the pan on silicone rather than cement, and test everything with a torch before you leave."
+  },
+  "ar": {
+   "title": "تركيب طقم الحمام",
+   "desc": "الارتفاعات، وقاعدة الكرسي الأرضي، وسيل بيعيش مع الاستخدام اليومي.",
+   "long": "حدد الارتفاعات قبل الحفر، وحط القاعدة على سيلكون مش أسمنت، واختبر كل حاجة بكشاف قبل ما تمشي."
+  },
+  "lessons": [
+   {
+    "slug": "layout",
+    "en": {
+     "title": "Setting heights before drilling",
+     "body": "Mark the drain centre, then set the seat at 40 cm, the basin rim at 80 to 85 cm and the shower mixer at 110 cm. Check the wall is plumb first: a 5 mm lean shows up in a mirror."
+    },
+    "ar": {
+     "title": "الارتفاعات قبل الحفر",
+     "body": "علّم على مركز الصرف، وخلي ارتفاع الكرسي 40 سم، وحرف الحوض 80-85 سم، وخلاط الدش 110 سم. اتأكد إن الحيطة مظبوطة الأول: ميل 5 مم بيبان في المراية."
+    },
+    "minutes": 12,
+    "quiz": [
+     {
+      "q": {
+       "en": "A basin rim normally sits at:",
+       "ar": "حرف الحوض عادةً على ارتفاع:"
+      },
+      "options": [
+       {
+        "en": "80-85 cm",
+        "ar": "80-85 سم"
+       },
+       {
+        "en": "60 cm",
+        "ar": "60 سم"
+       },
+       {
+        "en": "110 cm",
+        "ar": "110 سم"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "wc",
+    "en": {
+     "title": "Setting a floor-mounted WC",
+     "body": "Fit the pan connector dry first to check the length, then bed the pan on silicone, not cement, so it can come out again. Tighten the fixing bolts hand-tight and re-check the level before the silicone skins."
+    },
+    "ar": {
+     "title": "تركيب قاعدة أرضية",
+     "body": "ركّب وصلة الصرف من غير تثبيت الأول عشان تتأكد من الطول، وبعدين حط القاعدة على سيلكون مش أسمنت عشان تطلع تاني. اربط المسامير بإيدك واتأكد من الميزان قبل ما السيلكون ينشف."
+    },
+    "minutes": 16,
+    "quiz": [
+     {
+      "q": {
+       "en": "A floor-mounted pan is bedded on:",
+       "ar": "القاعدة الأرضية بتتحط على:"
+      },
+      "options": [
+       {
+        "en": "Silicone",
+        "ar": "سيلكون"
+       },
+       {
+        "en": "Cement",
+        "ar": "أسمنت"
+       },
+       {
+        "en": "Tile adhesive",
+        "ar": "مونة بلاط"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "seal",
+    "en": {
+     "title": "Sealing and testing",
+     "body": "Silicone needs a dry dust-free surface and twenty-four hours before water. Run both taps and flush twice, then look under the pan and at every joint with a torch for a weep."
+    },
+    "ar": {
+     "title": "السيل والتجربة",
+     "body": "السيلكون محتاج سطح ناشف ومن غير تراب، و24 ساعة قبل الماية. شغّل الحنفيتين واسحب مرتين، وبعدها بص تحت القاعدة وعند كل وصلة بكشاف على أي نزول."
+    },
+    "minutes": 8,
+    "quiz": [
+     {
+      "q": {
+       "en": "Before water goes on, silicone needs:",
+       "ar": "قبل ما الماية تيجي، السيلكون محتاج:"
+      },
+      "options": [
+       {
+        "en": "24 hours on a dry surface",
+        "ar": "24 ساعة على سطح ناشف"
+       },
+       {
+        "en": "5 minutes",
+        "ar": "5 دقايق"
+       },
+       {
+        "en": "Soap and water",
+        "ar": "صابون وماية"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "electrical-safety",
+  "category": "electrical",
+  "level": {
+   "en": "Beginner",
+   "ar": "مبتدئ"
+  },
+  "instructor": {
+   "en": "Ahmed Essam",
+   "ar": "احمد عصام"
+  },
+  "hours": 2,
+  "en": {
+   "title": "Home electrical safety",
+   "desc": "Isolate and prove dead, understand what an RCD does, and load a circuit without melting it.",
+   "long": "The three habits that prevent almost every domestic electrical accident, written for someone working on their own flat."
+  },
+  "ar": {
+   "title": "أمان الكهرباء في البيت",
+   "desc": "افصل وتأكد إن الكهرباء مقطوعة، وافهم الـ RCD بيعمل إيه، وحمّل الدايره من غير ما تسيح.",
+   "long": "تلات عادات بيمنعوا تقريبًا كل حوادث الكهرباء في البيت، مكتوبة لحد بيشتغل في شقته."
+  },
+  "lessons": [
+   {
+    "slug": "isolation",
+    "en": {
+     "title": "Isolate and prove dead",
+     "body": "Switch off at the breaker, prove your tester on a known live circuit, test the circuit you are working on, then prove the tester again. Never trust a switch label on its own."
+    },
+    "ar": {
+     "title": "افصل واتأكد إنها ميتة",
+     "body": "اقفل القاطع، اختبر جهاز القياس على دايرة فيها كهرباء معروفة، اختبر الدايره اللي بتشتغل عليها، وبعدين اختبر الجهاز تاني. عمرك ما تثق في لافتة المفتاح لوحدها."
+    },
+    "minutes": 12,
+    "quiz": [
+     {
+      "q": {
+       "en": "Before touching a circuit you must:",
+       "ar": "قبل ما تلمس دايرة لازم:"
+      },
+      "options": [
+       {
+        "en": "Prove the tester and prove dead",
+        "ar": "تختبر الجهاز وتتأكد إنها ميتة"
+       },
+       {
+        "en": "Just switch off",
+        "ar": "تقفل المفتاح وبس"
+       },
+       {
+        "en": "Ask someone",
+        "ar": "تسأل حد"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "rcd",
+    "en": {
+     "title": "RCDs and earthing",
+     "body": "An RCD trips at 30 mA in under 300 ms; press its test button every six months. Earthing gives a fault a path back to the source, so a loose earth screw is a real danger, not a detail."
+    },
+    "ar": {
+     "title": "الـ RCD والأرضي",
+     "body": "الـ RCD بيفصل على 30 مللي أمبير في أقل من 300 مللي ثانية؛ دوس زرار الاختبار كل ست شهور. الأرضي بيدي العطل مسار للرجوع للمصدر، فمسمار أرضي مرتخي خطر حقيقي مش تفصيلة."
+    },
+    "minutes": 12,
+    "quiz": [
+     {
+      "q": {
+       "en": "A domestic RCD trips at:",
+       "ar": "الـ RCD المنزلي بيفصل على:"
+      },
+      "options": [
+       {
+        "en": "30 mA",
+        "ar": "30 مللي أمبير"
+       },
+       {
+        "en": "300 mA",
+        "ar": "300 مللي أمبير"
+       },
+       {
+        "en": "3 A",
+        "ar": "3 أمبير"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "overload",
+    "en": {
+     "title": "Loads and extension leads",
+     "body": "A 16 A circuit carries about 3.5 kW. A heater and a kettle on the same reel extension will melt it, and a reel must be fully unwound before it takes load."
+    },
+    "ar": {
+     "title": "الأحمال والوصلات",
+     "body": "دايرة 16 أمبير بتشيل حوالي 3.5 كيلو وات. سخان وكاتيل على نفس الوصلة اللي على بكرة هيصهّروها، والبكرة لازم تتفتح كلها قبل ما تتحمّل."
+    },
+    "minutes": 10,
+    "quiz": [
+     {
+      "q": {
+       "en": "A cable reel must be unwound because:",
+       "ar": "بكرة السلك لازم تتفتح عشان:"
+      },
+      "options": [
+       {
+        "en": "A coiled reel overheats",
+        "ar": "البكرة الملفوفة بتسخن"
+       },
+       {
+        "en": "It looks better",
+        "ar": "شكلها أحسن"
+       },
+       {
+        "en": "It is lighter",
+        "ar": "وزنها أخف"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "wiring-basics",
+  "category": "electrical",
+  "level": {
+   "en": "Intermediate",
+   "ar": "متوسط"
+  },
+  "instructor": {
+   "en": "Ahmed Essam",
+   "ar": "احمد عصام"
+  },
+  "hours": 4,
+  "en": {
+   "title": "Wiring a room correctly",
+   "desc": "Plan the points, pick the cable size, and terminate so the next person can trust it.",
+   "long": "A room wired once, properly: sockets at the right heights, cable in safe routes, and terminals that hold copper instead of crushing it."
+  },
+  "ar": {
+   "title": "تمديد كهرباء أوضة صح",
+   "desc": "خطّط النقاط، اختار مقاس السلك، ونفّذ التوصيل بحيث اللي بعدك يثق فيه.",
+   "long": "أوضة تتمدد مرة واحدة صح: بريزات على الارتفاعات الصح، وسلك في مسارات آمنة، وأطراف ماسكة النحاس مش بتقصّه."
+  },
+  "lessons": [
+   {
+    "slug": "plan",
+    "en": {
+     "title": "Plan the points first",
+     "body": "Draw the room and place the sockets before you chase: 30 cm above the floor, 15 cm from a door frame, one every three metres of wall. The kitchen goes on its own circuit."
+    },
+    "ar": {
+     "title": "خطّط النقاط الأول",
+     "body": "ارسم الأوضة وحدد البريزات قبل ما تحفر: 30 سم فوق الأرض، 15 سم من حلوق الباب، واحد كل تلات متر حيطة. المطبخ على دايرة لوحده."
+    },
+    "minutes": 12,
+    "quiz": [
+     {
+      "q": {
+       "en": "Sockets normally sit how high?",
+       "ar": "البريزات عادةً على ارتفاع كام؟"
+      },
+      "options": [
+       {
+        "en": "30 cm above the floor",
+        "ar": "30 سم فوق الأرض"
+       },
+       {
+        "en": "5 cm above the floor",
+        "ar": "5 سم فوق الأرض"
+       },
+       {
+        "en": "1 m above the floor",
+        "ar": "1 متر فوق الأرض"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "cable",
+    "en": {
+     "title": "Cable size and routing",
+     "body": "Lighting runs on 1.5 mm² and sockets on 2.5 mm². Keep every run vertical or horizontal, never diagonal, so anyone drilling later knows where the cable is."
+    },
+    "ar": {
+     "title": "مقاس السلك والمسار",
+     "body": "الإنارة على 1.5 مم² والبريزات على 2.5 مم². خلي كل خط رأسي أو أفقي، مش مايل، عشان أي حد يحفر بعدك يعرف السلك فين."
+    },
+    "minutes": 12,
+    "quiz": [
+     {
+      "q": {
+       "en": "Socket circuits use:",
+       "ar": "دواير البريزات بتستخدم:"
+      },
+      "options": [
+       {
+        "en": "2.5 mm² cable",
+        "ar": "سلك 2.5 مم²"
+       },
+       {
+        "en": "1.5 mm² cable",
+        "ar": "سلك 1.5 مم²"
+       },
+       {
+        "en": "0.75 mm² cable",
+        "ar": "سلك 0.75 مم²"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "terminate",
+    "en": {
+     "title": "Terminating safely",
+     "body": "Strip 10 mm, keep every strand, and tighten each screw until it holds the copper without crushing it. Earth goes to earth, sleeved green-yellow, and no bare conductor is left showing."
+    },
+    "ar": {
+     "title": "التوصيل الآمن",
+     "body": "اعري 10 مم، حافظ على كل شعيرة، واربط كل مسمار لحد ما يمسك النحاس من غير ما يهرسه. الأرضي في الأرضي بلون أصفر وأخضر، ومفيش موصل عريان ظاهر."
+    },
+    "minutes": 14,
+    "quiz": [
+     {
+      "q": {
+       "en": "A good terminal holds the copper without:",
+       "ar": "الطرف الكويس بيمسك النحاس من غير:"
+      },
+      "options": [
+       {
+        "en": "Crushing or nicking it",
+        "ar": "هرس أو جرح"
+       },
+       {
+        "en": "Touching it",
+        "ar": "لمس"
+       },
+       {
+        "en": "Any screw",
+        "ar": "أي مسمار"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "breaker-panel",
+  "category": "electrical",
+  "level": {
+   "en": "Advanced",
+   "ar": "متقدم"
+  },
+  "instructor": {
+   "en": "Ahmed Essam",
+   "ar": "احمد عصام"
+  },
+  "hours": 3,
+  "en": {
+   "title": "Breaker panels and fault finding",
+   "desc": "Read a panel, understand why it tripped, and test a dead circuit properly.",
+   "long": "Labelling, the difference between an overload and an earth fault, and the two tests that find a damaged cable."
+  },
+  "ar": {
+   "title": "لوحة الكهرباء وتتبع الأعطال",
+   "desc": "اقرا اللوحة، وافهم ليه القاطع فصل، واختبر دايرة ميتة صح.",
+   "long": "التسميات، والفرق بين الحمل الزايد وعطل الأرضي، والاختبارين اللي بيكشفوا سلك تالف."
+  },
+  "lessons": [
+   {
+    "slug": "panel",
+    "en": {
+     "title": "Reading the panel",
+     "body": "Label every breaker with what it feeds, not with 'lights'. A normal domestic panel is a main switch, one RCD, and separate circuits for kitchen, sockets, lighting and air conditioning."
+    },
+    "ar": {
+     "title": "قراءة اللوحة",
+     "body": "سمّي كل قاطع باللي بيغذيه، مش كلمة \"نور\". اللوحة المنزلية الطبيعية: مفتاح رئيسي، وRCD واحد، ودواير منفصلة للمطبخ والبريزات والإنارة والتكييف."
+    },
+    "minutes": 10,
+    "quiz": [
+     {
+      "q": {
+       "en": "A breaker label should say:",
+       "ar": "لافتة القاطع المفروض تقول:"
+      },
+      "options": [
+       {
+        "en": "What it feeds",
+        "ar": "اللي بيغذيه"
+       },
+       {
+        "en": "'Lights'",
+        "ar": "\"نور\""
+       },
+       {
+        "en": "Nothing",
+        "ar": "ولا حاجة"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "tripping",
+    "en": {
+     "title": "Why a breaker trips",
+     "body": "A trip while appliances are running is an overload; a trip with nothing switched on is a fault to earth. Unplug everything, reset once, then add loads back one at a time."
+    },
+    "ar": {
+     "title": "ليه القاطع بيفصل",
+     "body": "فصل والأجهزة شغالة = حمل زايد. فصل ومفيش حاجة شغالة = عطل أرضي. افصل كل حاجة، ارجع القاطع مرة، وبعدها رجّع الأحمال واحد واحد."
+    },
+    "minutes": 14,
+    "quiz": [
+     {
+      "q": {
+       "en": "A trip with nothing switched on points to:",
+       "ar": "فصل ومفيش حاجة شغالة بيشير لـ:"
+      },
+      "options": [
+       {
+        "en": "A fault to earth",
+        "ar": "عطل أرضي"
+       },
+       {
+        "en": "An overload",
+        "ar": "حمل زايد"
+       },
+       {
+        "en": "A weak breaker",
+        "ar": "قاطع ضعيف"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "continuity",
+    "en": {
+     "title": "Testing a dead circuit",
+     "body": "With the circuit isolated, check continuity end to end, then insulation resistance to earth. A reading under 1 MΩ means stop and find the damage before you energise anything."
+    },
+    "ar": {
+     "title": "اختبار دايرة ميتة",
+     "body": "والدايرة مفصولة، اختبر الاستمرارية من الآخر للآخر، وبعدها مقاومة العزل للأرضي. قراية أقل من 1 ميجا أوم معناها قف ولاقي التلف قبل ما تدّي كهرباء."
+    },
+    "minutes": 12,
+    "quiz": [
+     {
+      "q": {
+       "en": "Insulation resistance under 1 MΩ means:",
+       "ar": "مقاومة عزل أقل من 1 ميجا أوم معناها:"
+      },
+      "options": [
+       {
+        "en": "Stop and find the damage",
+        "ar": "قف ولاقي التلف"
+       },
+       {
+        "en": "Energise anyway",
+        "ar": "ادّي كهرباء عادي"
+       },
+       {
+        "en": "Replace the breaker",
+        "ar": "غيّر القاطع"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "hand-tools",
+  "category": "carpentry",
+  "level": {
+   "en": "Beginner",
+   "ar": "مبتدئ"
+  },
+  "instructor": {
+   "en": "Ahmed Essam",
+   "ar": "احمد عصام"
+  },
+  "hours": 3,
+  "en": {
+   "title": "Hand tools and safe cutting",
+   "desc": "Saw, chisel and tape: how to cut straight, keep an edge, and check a frame for square.",
+   "long": "Three lessons on the basics that make every later job easier: a knife line to follow, a chisel that cuts instead of crushing, and the diagonal check."
+  },
+  "ar": {
+   "title": "العدد اليدوية والقطع الآمن",
+   "desc": "منشار وإزميل ومتر: إزاي تقطع عدل، وتحافظ على الحد، وتتأكد إن البرواز مربع.",
+   "long": "تلات دروس في الأساسيات اللي بتسهّل أي شغل بعدها: خط سكينة تمشي عليه، وإزميل بيقطع مش بيهرس، وفحص الأقطار."
+  },
+  "lessons": [
+   {
+    "slug": "saw",
+    "en": {
+     "title": "Sawing a straight line",
+     "body": "Mark with a knife, not a pencil, so the kerf has a wall to follow. Start with three short pulls at 30 degrees, then drop to 45 and let the saw do the work."
+    },
+    "ar": {
+     "title": "النشر على خط عدل",
+     "body": "علّم بسكينة مش قلم، عشان سن المنشار يلاقي حيطة يمشي عليها. ابدأ بتلات سحبات قصيرة على 30 درجة، وبعدها انزل لـ45 وسيب المنشار يشتغل."
+    },
+    "minutes": 12,
+    "quiz": [
+     {
+      "q": {
+       "en": "A cut line is marked with:",
+       "ar": "خط القطع بيتعلم بـ:"
+      },
+      "options": [
+       {
+        "en": "A knife",
+        "ar": "سكينة"
+       },
+       {
+        "en": "A pencil",
+        "ar": "قلم رصاص"
+       },
+       {
+        "en": "Chalk",
+        "ar": "طباشير"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "chisel",
+    "en": {
+     "title": "Sharpening and using a chisel",
+     "body": "A chisel that needs force is blunt and dangerous. Flatten the back once, hone the bevel at 25 to 30 degrees, and always cut away from your hand."
+    },
+    "ar": {
+     "title": "سن الإزميل واستخدامه",
+     "body": "الإزميل اللي محتاج قوة تبقى تلم وبتخطر. سطّح الضهر مرة، وسن الشطف على 25-30 درجة، واقطع دايمًا بعيد عن إيدك."
+    },
+    "minutes": 14,
+    "quiz": [
+     {
+      "q": {
+       "en": "A chisel is honed at about:",
+       "ar": "الإزميل بيتسن على حوالي:"
+      },
+      "options": [
+       {
+        "en": "25-30 degrees",
+        "ar": "25-30 درجة"
+       },
+       {
+        "en": "60 degrees",
+        "ar": "60 درجة"
+       },
+       {
+        "en": "90 degrees",
+        "ar": "90 درجة"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "measure",
+    "en": {
+     "title": "Measure twice, mark once",
+     "body": "Use the same tape for measuring and cutting, mark from the same end every time, and check a frame by its diagonals: equal diagonals mean square."
+    },
+    "ar": {
+     "title": "قيس مرتين وعلّم مرة",
+     "body": "استخدم نفس المتر في القياس والقطع، وعلّم من نفس الطرف كل مرة، واتأكد من البرواز بأقطاره: أقطار متساوية معناها مربع."
+    },
+    "minutes": 8,
+    "quiz": [
+     {
+      "q": {
+       "en": "A frame is square when:",
+       "ar": "البرواز يبقى مربع لما:"
+      },
+      "options": [
+       {
+        "en": "Its diagonals are equal",
+        "ar": "أقطاره متساوية"
+       },
+       {
+        "en": "Its sides look straight",
+        "ar": "ضلوعه تبان مستقيمة"
+       },
+       {
+        "en": "It stands up",
+        "ar": "يقف لوحده"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "furniture-assembly",
+  "category": "carpentry",
+  "level": {
+   "en": "Beginner",
+   "ar": "مبتدئ"
+  },
+  "instructor": {
+   "en": "Ahmed Essam",
+   "ar": "احمد عصام"
+  },
+  "hours": 2,
+  "en": {
+   "title": "Assembling flat-pack furniture",
+   "desc": "Sort, build square, and fix it to the wall so it stays where you put it.",
+   "long": "The order of work that turns a pile of panels into a wardrobe without unbolting anything twice."
+  },
+  "ar": {
+   "title": "تركيب أثاث فك وتركيب",
+   "desc": "رتّب، ركّب مربع، وثبّته في الحيطة عشان يفضل مكانه.",
+   "long": "ترتيب الشغل اللي بيحوّل كمية الألواح لدولاب من غير ما تحل حاجة مرتين."
+  },
+  "lessons": [
+   {
+    "slug": "prep",
+    "en": {
+     "title": "Sort the parts first",
+     "body": "Lay the panels out in the order you will use them, count the fittings against the list and keep screws in cups by size. Ten minutes here saves an hour of unbolting."
+    },
+    "ar": {
+     "title": "رتّب القطع الأول",
+     "body": "افرش الألواح بترتيب الاستخدام، عدّ الكماليات على القايمة، وحط المسامير في أكواب حسب المقاس. عشر دقايق هنا بتوفر ساعة فك."
+    },
+    "minutes": 10,
+    "quiz": [
+     {
+      "q": {
+       "en": "Before assembling you should:",
+       "ar": "قبل التركيب المفروض:"
+      },
+      "options": [
+       {
+        "en": "Sort panels and fittings",
+        "ar": "ترتّب الألواح والكماليات"
+       },
+       {
+        "en": "Start with the biggest screw",
+        "ar": "تبدأ بأكبر مسمار"
+       },
+       {
+        "en": "Glue everything",
+        "ar": "تلزق كل حاجة"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "build",
+    "en": {
+     "title": "Building square",
+     "body": "Leave every bolt finger-tight until the carcass is standing, then check the diagonals and tighten from the middle out. Cam locks need a quarter turn, not force."
+    },
+    "ar": {
+     "title": "التركيب المربع",
+     "body": "سيب كل مسمار مربوط بإيدك لحد ما الهيكل يقف، وبعدها اتأكد من الأقطار واربط من النص للبرا. الكام لوك محتاج ربع لفة، مش قوة."
+    },
+    "minutes": 16,
+    "quiz": [
+     {
+      "q": {
+       "en": "Cam locks need:",
+       "ar": "الكام لوك محتاج:"
+      },
+      "options": [
+       {
+        "en": "A quarter turn",
+        "ar": "ربع لفة"
+       },
+       {
+        "en": "A full turn with force",
+        "ar": "لفة كاملة بقوة"
+       },
+       {
+        "en": "Glue",
+        "ar": "غراء"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "wall",
+    "en": {
+     "title": "Fixing to the wall",
+     "body": "Any tall unit gets an anti-tip strap into a stud or a proper masonry anchor. Plasterboard on its own holds nothing heavy."
+    },
+    "ar": {
+     "title": "التثبيت في الحيطة",
+     "body": "أي وحدة عالية ليها شريط منع قلب في عرق خشب أو خابور حجري صح. الجبس لوحده مش شايل حاجة تقيلة."
+    },
+    "minutes": 8,
+    "quiz": [
+     {
+      "q": {
+       "en": "A tall unit is fixed with:",
+       "ar": "الوحدة العالية بتتثبت بـ:"
+      },
+      "options": [
+       {
+        "en": "An anti-tip strap into a stud",
+        "ar": "شريط منع قلب في عرق"
+       },
+       {
+        "en": "Nothing",
+        "ar": "ولا حاجة"
+       },
+       {
+        "en": "Double-sided tape",
+        "ar": "لاصق على الوشين"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "door-fitting",
+  "category": "carpentry",
+  "level": {
+   "en": "Intermediate",
+   "ar": "متوسط"
+  },
+  "instructor": {
+   "en": "Ahmed Essam",
+   "ar": "احمد عصام"
+  },
+  "hours": 3,
+  "en": {
+   "title": "Hanging a door that closes right",
+   "desc": "Square the frame, cut the hinges once, and adjust the swing.",
+   "long": "Most doors that rub or swing open were hung into a frame that was never plumb. This course fixes the cause first."
+  },
+  "ar": {
+   "title": "تركيب باب يقفل صح",
+   "desc": "ظبّط البرواز، اقطع المفصلات مرة، وظبّط الفتح.",
+   "long": "معظم الأبواب اللي بتحك أو بتفتح لوحدها اتركبت في برواز مش مظبوط. الكورس بيصلّح السبب الأول."
+  },
+  "lessons": [
+   {
+    "slug": "frame",
+    "en": {
+     "title": "Checking the frame",
+     "body": "The frame must be plumb and square before the door goes in. Pack and fix it, then measure the opening at the top, the middle and the bottom."
+    },
+    "ar": {
+     "title": "فحص البرواز",
+     "body": "البرواز لازم يكون مظبوط ومربع قبل ما الباب يدخل. اعمله تعبئة وثبّته، وبعدها قيس الفتحة من فوق ومن النص ومن تحت."
+    },
+    "minutes": 12,
+    "quiz": [
+     {
+      "q": {
+       "en": "Measure the opening in how many places?",
+       "ar": "قيس الفتحة في كام مكان؟"
+      },
+      "options": [
+       {
+        "en": "Three: top, middle, bottom",
+        "ar": "تلاتة: فوق، نص، تحت"
+       },
+       {
+        "en": "One",
+        "ar": "مكان واحد"
+       },
+       {
+        "en": "Ten",
+        "ar": "عشرة"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "hang",
+    "en": {
+     "title": "Hanging the door",
+     "body": "Trim 3 mm off the top and 8 mm off the bottom for clearance, cut the hinge recesses with a router or a sharp chisel, and hang the leaf on two wedges so it sits level."
+    },
+    "ar": {
+     "title": "تركيب الباب",
+     "body": "اقطع 3 مم من فوق و8 مم من تحت للتخلخل، اقطع مكان المفصلات بفريزة أو إزميل حاد، وارفع الضلفة على فلقتين عشان تطلع مظبوطة."
+    },
+    "minutes": 18,
+    "quiz": [
+     {
+      "q": {
+       "en": "Floor clearance for an internal door is about:",
+       "ar": "تخلخل الباب الداخلي من تحت حوالي:"
+      },
+      "options": [
+       {
+        "en": "8 mm",
+        "ar": "8 مم"
+       },
+       {
+        "en": "25 mm",
+        "ar": "25 مم"
+       },
+       {
+        "en": "0 mm",
+        "ar": "صفر"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "adjust",
+    "en": {
+     "title": "Adjusting the swing",
+     "body": "A door rubbing at the top needs the top hinge packed out from the frame. A door that swings open on its own means the frame is out of plumb, not that the hinges are bad."
+    },
+    "ar": {
+     "title": "تظبيط الفتح",
+     "body": "باب بيحك من فوق محتاج تعبئة لمفصلة فوق. باب بيفتح لوحده معناه البرواز مايل، مش المفصلات وحشة."
+    },
+    "minutes": 10,
+    "quiz": [
+     {
+      "q": {
+       "en": "A door that swings open alone means:",
+       "ar": "باب بيفتح لوحده معناه:"
+      },
+      "options": [
+       {
+        "en": "The frame is out of plumb",
+        "ar": "البرواز مايل"
+       },
+       {
+        "en": "The hinges are worn",
+        "ar": "المفصلات بايظة"
+       },
+       {
+        "en": "The door is too small",
+        "ar": "الباب صغير"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ac-maintenance",
+  "category": "cooling",
+  "level": {
+   "en": "Beginner",
+   "ar": "مبتدئ"
+  },
+  "instructor": {
+   "en": "Ahmed Essam",
+   "ar": "احمد عصام"
+  },
+  "hours": 2,
+  "en": {
+   "title": "AC maintenance and cleaning",
+   "desc": "Filters, coil and drain: the half hour that keeps a split unit cooling.",
+   "long": "Why a dirty filter freezes a coil, how to clear a drain before it stains a wall, and which symptoms mean gas is escaping rather than missing."
+  },
+  "ar": {
+   "title": "صيانة وتنظيف التكييف",
+   "desc": "الفلاتر والملف والصرف: نص ساعة بتخلي التكييف يبرّد.",
+   "long": "ليه الفلتر الوِسخ بيثلّج الملف، وإزاي تنضّف الصرف قبل ما يبوّظ الحيطة، وأنهي أعراض معناها إن الغاز بينقّص مش ناقص."
+  },
+  "lessons": [
+   {
+    "slug": "filters",
+    "en": {
+     "title": "Filters and airflow",
+     "body": "Wash the filters every two weeks in summer with lukewarm water and let them dry fully before refitting. A clogged filter freezes the coil and cuts cooling without showing a fault code."
+    },
+    "ar": {
+     "title": "الفلاتر والهوا",
+     "body": "اغسل الفلاتر كل أسبوعين في الصيف بماية فاترة وسيبها تنشف خالص قبل ما ترجّعها. الفلتر المسدود بيثلّج الملف وبيقلل التبريد من غير أي كود عطل."
+    },
+    "minutes": 10,
+    "quiz": [
+     {
+      "q": {
+       "en": "Filters are washed:",
+       "ar": "الفلاتر بتتغسل:"
+      },
+      "options": [
+       {
+        "en": "Every two weeks in summer",
+        "ar": "كل أسبوعين في الصيف"
+       },
+       {
+        "en": "Once a year",
+        "ar": "مرة في السنة"
+       },
+       {
+        "en": "Never",
+        "ar": "أبدًا"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "coil",
+    "en": {
+     "title": "Cleaning the coil and drain",
+     "body": "Brush the outdoor coil front to back, then flush the indoor drain line with water and confirm it drips outside. A blocked drain shows up as water on the wall, not on the floor."
+    },
+    "ar": {
+     "title": "تنظيف الملف والصرف",
+     "body": "افرش الملف الخارجي من قدام لورا، وبعدها اغسل خط الصرف بماية واتأكد إنه بينقط برا. الصرف المسدود بيبان بماية على الحيطة مش على الأرض."
+    },
+    "minutes": 14,
+    "quiz": [
+     {
+      "q": {
+       "en": "A blocked drain shows as:",
+       "ar": "الصرف المسدود بيبان على شكل:"
+      },
+      "options": [
+       {
+        "en": "Water on the wall",
+        "ar": "ماية على الحيطة"
+       },
+       {
+        "en": "A noisy fan",
+        "ar": "صوت مروحة"
+       },
+       {
+        "en": "A cold room",
+        "ar": "أوضة ساقعة"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "gas",
+    "en": {
+     "title": "Reading the signs",
+     "body": "Ice on the small pipe, weak cooling and a hissing joint point to low refrigerant. That is a leak to find, not gas to top up every season."
+    },
+    "ar": {
+     "title": "قراءة العلامات",
+     "body": "تلج على الماسورة الصغيرة، وتبريد ضعيف، ووصلة بتسّس معناها غاز قليل. ده تسريب لازم يتلاقى، مش غاز يتزود كل موسم."
+    },
+    "minutes": 12,
+    "quiz": [
+     {
+      "q": {
+       "en": "Ice on the small pipe means:",
+       "ar": "التلج على الماسورة الصغيرة معناه:"
+      },
+      "options": [
+       {
+        "en": "Find the leak",
+        "ar": "لاقي التسريب"
+       },
+       {
+        "en": "Add gas every year",
+        "ar": "زوّد غاز كل سنة"
+       },
+       {
+        "en": "Nothing",
+        "ar": "مفيش حاجة"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ac-install",
+  "category": "cooling",
+  "level": {
+   "en": "Advanced",
+   "ar": "متقدم"
+  },
+  "instructor": {
+   "en": "Ahmed Essam",
+   "ar": "احمد عصام"
+  },
+  "hours": 4,
+  "en": {
+   "title": "Installing a split AC",
+   "desc": "Position, pipework, vacuum and commissioning, done so the unit lasts.",
+   "long": "The vacuum step is the one people skip, and the one that decides whether the compressor survives five years or two."
+  },
+  "ar": {
+   "title": "تركيب تكييف سبليت",
+   "desc": "المكان، والمواسير، والتفريغ، والتشغيل، بطريقة تخلي الوحدة تعيش.",
+   "long": "خطوة التفريغ هي اللي الناس بتتخطاها، وهي اللي بتحدد الكومبروسر يعيش خمس سنين ولا سنتين."
+  },
+  "lessons": [
+   {
+    "slug": "siting",
+    "en": {
+     "title": "Choosing the position",
+     "body": "Put the indoor unit high on a wall with 15 cm clear above it and keep the pipe run under three metres. The outdoor unit needs shade, free airflow and a wall that can carry the bracket."
+    },
+    "ar": {
+     "title": "اختيار المكان",
+     "body": "حط الوحدة الداخلية عالية على الحيطة وسيب 15 سم فاضي فوقها، وخلي طول المواسير أقل من تلات متر. الوحدة الخارجية محتاجة ضل وهوا حر وحيطة تشيل الكمر."
+    },
+    "minutes": 12,
+    "quiz": [
+     {
+      "q": {
+       "en": "Clearance above the indoor unit:",
+       "ar": "المسافة الفاضية فوق الوحدة الداخلية:"
+      },
+      "options": [
+       {
+        "en": "15 cm",
+        "ar": "15 سم"
+       },
+       {
+        "en": "2 cm",
+        "ar": "2 سم"
+       },
+       {
+        "en": "Nothing needed",
+        "ar": "مش مطلوبة"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "pipework",
+    "en": {
+     "title": "Pipework and vacuum",
+     "body": "Flare the ends square, torque the nuts to the maker's figure, and pull a vacuum for at least fifteen minutes down to 500 microns before you release the gas. Skipping it leaves moisture in the circuit."
+    },
+    "ar": {
+     "title": "المواسير والتفريغ",
+     "body": "اعمل الشفة عدلة، اربط الصواميل بالعزم المكتوب، واعمل تفريغ 15 دقيقة على الأقل لحد 500 ميكرون قبل ما تفتح الغاز. تخطيها بيسيب رطوبة في الدايرة."
+    },
+    "minutes": 20,
+    "quiz": [
+     {
+      "q": {
+       "en": "Minimum vacuum time:",
+       "ar": "أقل وقت تفريغ:"
+      },
+      "options": [
+       {
+        "en": "15 minutes",
+        "ar": "15 دقيقة"
+       },
+       {
+        "en": "1 minute",
+        "ar": "دقيقة"
+       },
+       {
+        "en": "None",
+        "ar": "ولا حاجة"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "test",
+    "en": {
+     "title": "Commissioning",
+     "body": "Open the valves, run cooling for twenty minutes, and check the split: 8 to 12 degrees between return and supply air. Water on the floor means the drain slope is wrong."
+    },
+    "ar": {
+     "title": "التشغيل والتسليم",
+     "body": "افتح المحابس، شغّل التبريد عشرين دقيقة، وقيس الفرق: 8-12 درجة بين هوا السحب وهوا الدفع. ماية على الأرض معناها ميل الصرف غلط."
+    },
+    "minutes": 12,
+    "quiz": [
+     {
+      "q": {
+       "en": "Normal split between return and supply air:",
+       "ar": "الفرق الطبيعي بين هوا السحب والدفع:"
+      },
+      "options": [
+       {
+        "en": "8-12 degrees",
+        "ar": "8-12 درجة"
+       },
+       {
+        "en": "1-2 degrees",
+        "ar": "1-2 درجة"
+       },
+       {
+        "en": "25 degrees",
+        "ar": "25 درجة"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "fridge-basics",
+  "category": "cooling",
+  "level": {
+   "en": "Beginner",
+   "ar": "مبتدئ"
+  },
+  "instructor": {
+   "en": "Ahmed Essam",
+   "ar": "احمد عصام"
+  },
+  "hours": 2,
+  "en": {
+   "title": "Fridge and freezer basics",
+   "desc": "How cold is made, the three faults you can fix yourself, and defrosting without damage.",
+   "long": "Compressor, condenser, capillary, evaporator: four parts explain almost every fridge symptom you will meet."
+  },
+  "ar": {
+   "title": "أساسيات التلاجة والفريزر",
+   "desc": "إزاي البرودة بتتعمل، وتلات أعطال تقدر تصلحها بنفسك، والتسييح من غير تلف.",
+   "long": "كومبروسر، ومكثف، وشعيرة، ومبخر: أربع قطع بتشرح تقريبًا كل عرض هتقابله."
+  },
+  "lessons": [
+   {
+    "slug": "cold",
+    "en": {
+     "title": "How a fridge makes cold",
+     "body": "The compressor pushes gas round the circuit: it absorbs heat in the evaporator inside and dumps it at the condenser at the back. Warm air at the back means the condenser is dusty, not that the fridge is dying."
+    },
+    "ar": {
+     "title": "إزاي التلاجة بتبرّد",
+     "body": "الكومبروسر بيلف الغاز في الدايرة: بيمتص الحرارة في المبخر اللي جوه ويرميها في المكثف اللي ورا. هوا سخن ورا معناه المكثف مترب، مش إن التلاجة بتموت."
+    },
+    "minutes": 12,
+    "quiz": [
+     {
+      "q": {
+       "en": "Warm air at the back means:",
+       "ar": "الهوا السخن ورا معناه:"
+      },
+      "options": [
+       {
+        "en": "The condenser is dusty",
+        "ar": "المكثف مترب"
+       },
+       {
+        "en": "The compressor failed",
+        "ar": "الكومبروسر باظ"
+       },
+       {
+        "en": "Normal, ignore it",
+        "ar": "عادي، تجاهل"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "faults",
+    "en": {
+     "title": "Common faults",
+     "body": "Not cooling with the compressor running: check the door seal with a paper strip and clean the condenser. Clicking every few minutes is usually the start relay, a cheap part behind the compressor."
+    },
+    "ar": {
+     "title": "أعطال شائعة",
+     "body": "مش بيبرّد والكومبروسر شغال: اختبر كاوتش الباب بشريط ورق ونضّف المكثف. طقطقة كل كام دقيقة غالبًا ريلاي التشغيل، قطعة رخيصة ورا الكومبروسر."
+    },
+    "minutes": 14,
+    "quiz": [
+     {
+      "q": {
+       "en": "A door seal is tested with:",
+       "ar": "كاوتش الباب بيتختبر بـ:"
+      },
+      "options": [
+       {
+        "en": "A paper strip",
+        "ar": "شريط ورق"
+       },
+       {
+        "en": "Water",
+        "ar": "ماية"
+       },
+       {
+        "en": "A hammer",
+        "ar": "شاكوش"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   },
+   {
+    "slug": "defrost",
+    "en": {
+     "title": "Defrost and drainage",
+     "body": "Ice build-up blocks airflow. Defrost fully with the door open and never with a knife, then clear the drain hole at the back of the freezer compartment with a piece of wire."
+    },
+    "ar": {
+     "title": "التسييح والصرف",
+     "body": "تراكم التلج بيسد الهوا. سيح خالص والباب مفتوح وعمرك ما تستخدم سكينة، وبعدها نضّف فتحة الصرف ورا درج الفريزر بسلك."
+    },
+    "minutes": 10,
+    "quiz": [
+     {
+      "q": {
+       "en": "Ice is removed with:",
+       "ar": "التلج بيتشال بـ:"
+      },
+      "options": [
+       {
+        "en": "Time and an open door",
+        "ar": "وقت وباب مفتوح"
+       },
+       {
+        "en": "A knife",
+        "ar": "سكينة"
+       },
+       {
+        "en": "Hot water poured in",
+        "ar": "ماية سخنة تتكب"
+       }
+      ],
+      "answer": 0
+     }
+    ]
+   }
+  ]
+ }
+]
