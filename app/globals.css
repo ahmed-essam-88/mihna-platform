@@ -87,7 +87,7 @@ html[dir="rtl"] .hero .kicker{letter-spacing:0}
 .pcard h3{padding:8px 16px 0;font-size:16.5px;font-weight:600;line-height:1.35}
 .pcard p.muted{padding:4px 16px 0;font-size:13.5px}
 .pcard p.meta{padding:10px 16px 16px;margin:0;font-size:12.5px;color:var(--muted);letter-spacing:.02em}
-.cover-hero{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#0d1218}
+.cover-hero{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#0d1218;aspect-ratio:16/9;max-width:460px}
 .cover-hero img{width:100%;height:100%;object-fit:cover;display:block}
 .steps{counter-reset:step;list-style:none;padding:0;margin:0;display:grid;gap:12px}
 .steps li{position:relative;padding:0 0 0 44px;color:var(--ink-2)}
